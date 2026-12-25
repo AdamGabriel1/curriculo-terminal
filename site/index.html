@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currículo no terminal: Adam Gabriel Garcia de Souza</title>
+<meta name="description" content="O currículo de Adam Gabriel como um programa de terminal em Go, que também roda aqui no navegador.">
+<meta name="theme-color" content="#090b0f">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/tema.css">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  /* Aplica o tema salvo antes da primeira pintura; a chave é a mesma do portfólio e do blog. */
+  (function () { var t = null; try { t = localStorage.getItem('tema-preferido'); } catch (e) {} document.documentElement.setAttribute('data-theme', t || 'dark'); })();
+</script>
+</head>
+<body>
+<header class="site-header"><div class="container">
+  <a class="brand" href="./"><span class="logo" aria-hidden="true">C</span>Adam Gabriel — Currículo</a>
+  <nav class="nav-links" aria-label="Meus sites"><a href="../minha-mesa/">Mesa</a><a href="../arvore-das-distros/">Distros</a><a href="../estratos-de-estudo/">Estudos</a><a href="./" aria-current="page">Currículo</a><a href="../rio-acima/">Rio</a><a href="../raio-x/">Raio-X</a><a href="../sistema-solar/">Sistema</a><a href="https://adamgabriel1.github.io/portfolio/">Portfólio</a><button id="theme-toggle" class="icon-btn" type="button" aria-label="Ativar tema claro">☀</button></nav>
+</div></header>
+<h1 class="oculto">Currículo de Adam Gabriel Garcia de Souza</h1>
+<main id="terminal" tabindex="0" aria-label="Currículo. Use as setas para navegar."><pre id="tela">Abrindo o currículo.</pre></main>
+<noscript><p>Este currículo precisa de JavaScript. <a href="cv.txt">Leia em texto</a>.</p></noscript>
+<div id="teclas" role="group" aria-label="Navegar"><button data-tecla="left" aria-label="Seção anterior">◀</button><button data-tecla="right" aria-label="Próxima seção">▶</button><button data-tecla="up" aria-label="Subir">▲</button><button data-tecla="down" aria-label="Descer">▼</button></div>
+<p id="fora"><a href="cv.txt">Ler em texto</a><a href="https://github.com/AdamGabriel1/curriculo-terminal">Rodar no seu terminal</a></p>
+<script src="wasm_exec.js"></script>
+<script type="module" src="pagina.js"></script>
+<script type="module" src="tema.js"></script>
+</body>
+</html>
