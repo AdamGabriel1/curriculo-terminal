@@ -24,3 +24,7 @@ Sem instalar nada:
 Em Settings, Pages, escolha "GitHub Actions" como fonte. Cada push na `main` testa, compila e publica.
 
 Visual: `css/tokens.css`, `components.css` e `tema.css` são cópias do design system do [portfolio](https://github.com/AdamGabriel1/portfolio) usadas no blog. Só `css/styles.css` é deste site.
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
